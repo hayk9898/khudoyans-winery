@@ -1,0 +1,242 @@
+{
+  "brand": "KHUDOYANS WINERY",
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "wines": "Our Wines",
+    "VayotsDZor": "Gallery",
+    "contact": "Contact",
+    "visit": "Visit Us"
+  },
+  "hero": {
+    "eyebrow": "KHUDOYANS WINERY · YELPIN · ARMENIA"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Our Story",
+    "p1": "Khudoyans Winery LLC is a family-owned boutique winery project based in the village of Yelpin, Vayots Dzor Province, a place where grape growing and winemaking have long been part of everyday life. The project is built on family winemaking traditions and an individual approach. We believe in a simple idea: good wine begins first and foremost with good grapes and careful work.",
+    "p2": "Gineshog is a family wine created through the combination of the unique nature of Vayots Dzor and Armenian winemaking traditions.",
+    "p3": "Our wine is made from the Areni grape variety, grown in the sunny and mountainous conditions of Yelpin village in Vayots Dzor Province. Every harvest is handled with care, preserving the natural character of the grapes and the unique characteristics of the region.",
+    "p4": "The red dry wine made from the Areni grape has a deep character, rich aroma, and balanced taste. It is crafted according to a family winemaking approach, in small quantities and with great attention to every detail.",
+    "p5": "Gineshog is more than just wine. It is a little story of Vayots Dzor, captured in a bottle."
+  },
+  "tasting": {
+    "title": "WINE TASTING & SALES",
+    "subtitle": "Discover the flavors of Vayots Dzor around one table.",
+    "p1": "At KHUDOYANS WINERY, wine tasting becomes a unique gastronomic experience, where the traditions of Armenian winemaking come together with the rich flavors of national cuisine. We offer our guests our own wines: Gineshog red dry wine made from Areni grapes and Nrb uyn white dry wine made from Voskehat grapes. They are paired with carefully selected local cheeses, delicious meat appetizers, and traditional Armenian barbecue. Each pairing reveals new nuances of the wine, creating harmony between aroma, taste, and tradition. Enjoy the hospitality of Vayots Dzor, the warmth of the Armenian table, and authentic wine culture in an unforgettable atmosphere.",
+    "p2": "The right pairing of wine and food allows you to discover the wine's aroma and flavor more fully and enjoy an authentic gastronomic experience of Vayots Dzor.",
+    "item1": "Wine tasting and sales",
+    "item2": "Selection of cheeses",
+    "item3": "Selection of Armenian barbecue",
+    "item4": "Local and traditional flavors",
+    "p3": "During your visit, you can also discover our family winery, learn about the unique characteristics of the Areni grape, and, if you wish, purchase Gineshog to take home with you.",
+    "button": "Book a Visit"
+  },
+  "wine": {
+    "eyebrow": "KHUDOYANS WINERY",
+    "title": "GINESHOG",
+    "subtitle": "Red Dry Wine — Areni",
+    "description": "This wine stands out for its deep, rich dark red color, expressive grape aroma, and harmonious flavor profile. Its dry taste reveals the natural acidity characteristic of Areni grapes, giving the wine freshness, balance, and a pleasant elegance.",
+    "details": "Every sip reveals the character of Armenian grapes, leaving a lasting and pleasant aftertaste that makes a memorable impression on true wine lovers. Gineshog is more than just wine; it is an expression of the land of Vayots Dzor, its sunshine, and Armenian winemaking heritage.",
+    "typeLabel": "Type:",
+    "type": "Red Dry",
+    "grapeLabel": "Grape Variety:",
+    "grape": "Areni",
+    "vintageLabel": "Vintage:",
+    "vintage": "2023",
+    "originLabel": "Origin:",
+    "origin": "Yelpin, Vayots Dzor, Armenia",
+    "productionLabel": "Production:",
+    "production": "Family Winemaking",
+    "alcoholLabel": "Alcohol:",
+    "alcohol": "13.5%",
+    "button": "Order Now",
+    "priceLabel": "Price",
+    "volumeLabel": "Bottle Size",
+    "volume": "750 ml"
+  },
+  "nrbUyn": {
+    "eyebrow": "KHUDOYANS WINERY · NEW WINE",
+    "title": "NRBUYN",
+    "subtitle": "White Dry Wine — Voskehat",
+    "description": "Nrb uyn is a white dry wine made from the Armenian Voskehat grape variety.",
+    "details": "It expresses the natural character of the grapes, combining freshness, elegance, and a balanced flavor profile. Every glass reveals the uniqueness of Armenian viticulture, conveying the warmth of Vayots Dzor's nature and family winemaking. Nrb uyn is created for those who appreciate simplicity, elegance, and the distinctive character of authentic Armenian wine.",
+    "typeLabel": "Type:",
+    "type": "White Dry Wine",
+    "grapeLabel": "Grape Variety:",
+    "grape": "Voskehat",
+    "vintageLabel": "Vintage:",
+    "vintage": "2025",
+    "productionLabel": "Origin:",
+    "production": "Yelpin, Vayots Dzor, Armenia",
+    "alcoholLabel": "Alcohol:",
+    "alcohol": "14.5%",
+    "priceLabel": "Price",
+    "volumeLabel": "Bottle Size",
+    "volume": "750 ml"
+  },
+  "vayotsDzor": {
+    "heading": "VAYOTS DZOR: A LAND OF THOUSAND-YEAR HISTORY AND WINE",
+    "intro": "Discover the secrets of the mountains, ancient monasteries, and the birthplace of Armenian winemaking — a land where mountains preserve history and every road has a story to tell.",
+    "featured": {
+      "shresti": {
+        "title": "Shresti Mountain",
+        "description": "A symbol of Yelpin's natural landscape. Shresti Mountain represents our homeland, memories, and roots. Its beautiful silhouette also became the inspiration behind the label of our NRBUYN white dry wine. The choice of the mountain image was not accidental: it reflects our connection to our homeland, the land, and our traditions. Just as Shresti Mountain is an inseparable part of Yelpin's landscape, our wine carries the character and identity of this land."
+      },
+      "noravank": {
+        "title": "Noravank",
+        "description": "One of the most magnificent historical and cultural treasures of Vayots Dzor, Noravank impresses every visitor with its grandeur and unique beauty. The monastic complex, which flourished in the 13th century, is renowned for its distinctive architecture, delicate stone carvings, and especially the remarkable two-storey structure of the Church of the Holy Mother of God. Surrounded by red cliffs, Noravank seems to blend into the surrounding landscape, creating a scene where history and nature become one. It is not only a valuable monument of spiritual heritage but also a remarkable example of Armenian architectural art."
+      }
+    },
+    "places": {
+      "ditivan": {
+        "title": "Ditvan (Ditavank)",
+        "description": "North of Yelpin, in the Gndasar Mountains, rises Ditvan, standing at an altitude of 2,835 metres — one of the mysterious natural and spiritual places of our region. The chapel at the mountain's summit is a sacred place for the people of Yelpin. According to local legend, Lake Van can be seen from the summit."
+      },
+      "areniCave": {
+        "title": "Areni-1 Cave",
+        "description": "A cave where traces of one of the world's oldest wine-production complexes have been discovered. Archaeologists found wine-production facilities dating back approximately 6,000 years, as well as the world's oldest preserved leather shoe."
+      },
+      "smbataberd": {
+        "title": "Smbataberd Fortress",
+        "description": "A medieval fortress located high in the mountains. It tells the story of Vayots Dzor's defensive history and its past."
+      },
+      "jermuk": {
+        "title": "Jermuk Waterfall",
+        "description": "A beautiful natural setting where water flows down from the rocks into a gorge, creating an impressive view."
+      },
+      "herherLake": {
+        "title": "Herher Lake",
+        "description": "A charming corner of mountain nature, surrounded by green slopes and peaceful landscapes."
+      },
+      "spitakavor": {
+        "title": "Spitakavor Monastery",
+        "description": "A 14th-century Armenian monastic complex near the village of Vernashen. It stands out for its architecture and medieval khachkars (cross-stones)."
+      },
+      "vayotsSar": {
+        "title": "Vayots Sar",
+        "description": "An extinct volcano with a unique crater. Its summit offers impressive views of the mountains and valleys of Vayots Dzor."
+      },
+      "gndevank": {
+        "title": "Gndevank Monastery",
+        "description": "A 10th-century monastic complex located in the gorge of the Arpa River. Surrounded by mountains, it preserves valuable examples of medieval Armenian architecture."
+      },
+      "shativank": {
+        "title": "Shativank Monastery",
+        "description": "A historic monastic complex located near the village of Shatin. It is an interesting stop for those exploring the historical heritage of Vayots Dzor."
+      },
+      "herherWaterfall": {
+        "title": "Herher Waterfall",
+        "description": "One of the charming natural attractions in the surroundings of Herher village. The journey to the waterfall offers an opportunity to discover the mountain landscapes of Vayots Dzor."
+      },
+      "gnishikCanyon": {
+        "title": "Gnishik Canyon",
+        "description": "One of the most impressive natural areas of Vayots Dzor. Red cliffs, deep gorges, and wild nature create an unforgettable landscape."
+      },
+      "aratesMonastery": {
+        "title": "Arates Monastery",
+        "description": "A historic monastic complex in the picturesque valley of the Arates River. It is surrounded by mountains and peaceful natural scenery."
+      },
+      "tukhManuk": {
+        "title": "Tukh Manuk",
+        "description": "A historic sanctuary and an interesting example of Armenian spiritual heritage. It stands out for its stone architecture and historic surroundings."
+      },
+      "martirosChurch": {
+        "title": "Martiros Cave Church",
+        "description": "A historic sanctuary carved into the rock, representing a unique example of the spiritual and architectural heritage of Vayots Dzor."
+      },
+      "orbelyanCaravanserai": {
+        "title": "Orbelian Caravanserai",
+        "description": "A medieval caravanserai built in 1332 on the Selim Pass. It was an important stop along the Silk Road and is one of the best-preserved caravanserais in Armenia."
+      },
+      "tanahat": {
+        "title": "Tanahat Monastery",
+        "description": "An 8th-century historic monastic complex near the village of Vernashen. Traces of the medieval University of Gladzor have been discovered in the monastery's surroundings."
+      },
+      "proshaberd": {
+        "title": "Proshaberd Fortress",
+        "description": "A 13th-century medieval fortress located near Spitakavor Monastery. Its mountainous location and fortress ruins reflect the defensive history of Vayots Dzor."
+      },
+      "jrovank": {
+        "title": "Jrovank",
+        "description": "A historic sanctuary hidden among the rocky landscapes of Vayots Dzor. It stands out for its natural surroundings and cave architecture, representing an interesting chapter of the region's spiritual heritage."
+      },
+      "tsaghatsKar": {
+        "title": "Tsaghats Kar Monastery Complex",
+        "description": "A medieval monastic complex located in the mountainous heights of Vayots Dzor. Its churches, khachkars (cross-stones), and stone carvings dating back to the 10th century represent a valuable part of Armenia's spiritual and cultural heritage."
+      },
+      "gladzorUniversity": {
+        "title": "University of Gladzor",
+        "description": "One of the renowned educational and scientific centres of medieval Armenia. Philosophy, theology, mathematics, astronomy, and miniature painting flourished here. The University of Gladzor remains an important symbol of the history of Armenian education and culture."
+      }
+    },
+    "future": {
+      "title": "Coming Soon — New Opportunities",
+      "p1": "Vayots Dzor is rich in countless attractions, historical monuments, ancient monasteries, and extraordinary natural beauty. This remarkable region offers visitors endless opportunities for discovery, exploring cultural heritage, and creating unforgettable memories.",
+      "p2": "In the near future, KHUDOYANS WINERY also plans to establish a guesthouse and develop tourism services, giving our guests the opportunity to experience the beauty and hospitality of Vayots Dzor even more fully."
+    }
+  },
+  "heritage": {
+    "eyebrow": "OUR HERITAGE",
+    "title": "The Spirit of Vayots Dzor",
+    "description": "Every bottle carries the character of Areni grapes, the unique terroir of Vayots Dzor, and the care of family winemaking, bringing Armenian tradition and authentic craftsmanship into every glass.",
+    "comingTitle": "NEW WINES COMING SOON",
+    "p1": "KHUDOYANS WINERY is currently also working on creating white and rosé wines.",
+    "p2": "Our goal is to preserve the same family approach and quality while creating new wines that express the nature of Vayots Dzor and the unique characteristics of Armenian grapes.",
+    "p3": "Coming soon — new flavors, new colors, the same family craftsmanship."
+  },
+  "story": {
+    "title": "Become Part of Our Story",
+    "description": "Discover the winemaking traditions of Vayots Dzor, enjoy the unique taste of our wines, and get to know our story. Follow us on social media to discover the beauty of our vineyards, the secrets of winemaking, and our warm hospitality."
+  },
+  "booking": {
+  "title": "Book a Visit and Overnight Stay",
+  "subtitle": "Discover Armenian winemaking traditions, enjoy a wine tasting, and relax in Vayots Dzor.",
+  "tastingTitle": "Wine Tasting",
+  "tasting1": "🍷 Wine Tasting and Sales – A selection of our own wines, including red, white, and rosé varieties.",
+  "tasting2": "🧀 Cheese Selection – Carefully selected local and traditional cheeses that perfectly complement the flavors of our wines.",
+  "tasting3": "🍇 Local Flavors – Homemade dishes, farm products, and traditional Armenian appetizers.",
+  "tasting4": "🥩 Armenian Barbecue and Hot Dishes – Juicy traditionally prepared barbecue, fresh meat dishes, and beloved flavors of Armenian cuisine.",
+  "overnightTitle": "Overnight Stay",
+  "overnightDescription": "Enjoy the nature of Vayots Dzor and relax in our welcoming atmosphere.",
+  "name": "Full Name",
+  "namePlaceholder": "Your name",
+  "phone": "Phone Number",
+  "email": "Email Address",
+  "visitDate": "Visit Date",
+  "guests": "Number of Guests",
+  "person": "guests",
+  "visitType": "Type of Visit",
+  "visitTypes": {
+    "tasting": "Wine Tasting",
+    "tour": "Winery Tour",
+    "tourAndTasting": "Winery Tour and Wine Tasting"
+  },
+  "overnight": "Overnight Stay",
+  "overnightOption": "Yes, I would like to stay overnight",
+  "checkIn": "Check-in Date",
+  "checkOut": "Check-out Date",
+  "message": "Additional Notes",
+  "messagePlaceholder": "Your requests...",
+  "sending": "Sending...",
+  "submit": "Submit Booking Request",
+  "success": "Your request has been successfully submitted. We will contact you soon.",
+  "error": "Your request could not be submitted. Please try again.",
+  "sendError": "Submission failed.",
+  "validationDate": "The check-out date must be later than the check-in date.",
+  "emailSubject": "New Booking Request — KHUDOYANS WINERY",
+  "yes": "Yes",
+  "no": "No",
+  "notSpecified": "Not specified",
+  "noMessage": "No additional notes"
+},
+  "contact": {
+    "eyebrow": "GET IN TOUCH",
+    "title": "Contact Us",
+    "address": "Yelpin, Vayots Dzor, Armenia",
+    "map": "Open Map"
+  },
+  "footer": {
+    "rights": "© 2026 Khudoyans Winery. All rights reserved."
+  }
+}
