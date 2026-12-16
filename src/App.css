@@ -1871,3 +1871,13 @@ header,
   max-width: none !important;
   margin: 0 !important;
 }
+/* FULL WIDTH WEBSITE FIX */
+
+.winery-site,
+.App,
+#root {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
