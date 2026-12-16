@@ -1831,19 +1831,5 @@ margin-bottom: 0 !important;
 
   .hero-video {
     transform: scale(1.18) !important;
-  } /* FULL WIDTH FIX */html,html,
-body,
-#root {
-  width: 100% !important;
-  max-width: 100% !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-
-#root,
-.winery-site {
-  width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
+  }
 }
