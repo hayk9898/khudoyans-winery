@@ -1832,4 +1832,42 @@ margin-bottom: 0 !important;
   .hero-video {
     transform: scale(1.18) !important;
   }
+}/* FULL WIDTH WEBSITE FIX */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100% !important;
+  min-width: 320px;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: hidden;
+}
+
+.winery-site,
+.App {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* HEADER */
+header,
+.navbar,
+.header {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+/* HERO */
+.hero-section {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
 }
