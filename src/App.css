@@ -7,7 +7,19 @@
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
+html,
+body,
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
 
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+}
 .site-logo {
   display: flex;
   align-items: center;
@@ -311,7 +323,7 @@ img {
 .about-section {
   background: #5b0723;
   color: #ffffff;
-   max-width: 1200px;
+   max-width: 100%;
   margin: 0 auto;
   padding: 20px 30px;
 }
@@ -1870,14 +1882,4 @@ header,
   width: 100% !important;
   max-width: none !important;
   margin: 0 !important;
-}
-/* FULL WIDTH WEBSITE FIX */
-
-.winery-site,
-.App,
-#root {
-  width: 100% !important;
-  max-width: none !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
 }
